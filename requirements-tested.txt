@@ -1,0 +1,8 @@
+chromadb==1.5.9
+scikit-learn==1.9.1
+numpy==2.5.4
+pytest==9.2.0
+# openai==3.66.0 was installed only to test the client wrapper against a stub (no live API call was made)
+openai==3.66.0
+streamlit==1.68.0
+reportlab==5.0.1
