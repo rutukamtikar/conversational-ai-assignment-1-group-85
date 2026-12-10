@@ -1,0 +1,1123 @@
+{
+ "dev": [
+  {
+   "q": "How is rice land prepared before transplanting?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Land Preparation and Puddling | Rice Cultivation Basics",
+    "Soil and Nutrients | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - soil]\nBefore transplanting, rice land is prepared by ploughing and levelling so that water spreads evenly. [1] For transplanted rice the field is usuall"
+  },
+  {
+   "q": "What is puddling in rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Land Preparation and Puddling | Rice Cultivation Basics",
+    "System of Rice Intensification | Rice Cultivation Basics"
+   ],
+   "text": "[Rice]\nBefore transplanting, rice land is prepared by ploughing and levelling so that water spreads evenly. [1] For transplanted rice the field is usually puddl"
+  },
+  {
+   "q": "What is alternate wetting and drying in rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Water and Irrigation | Rice Cultivation Basics",
+    "Excess Rain and Waterlogging | General Weather and Climate Risk Notes"
+   ],
+   "text": "[Rice - water]\nRice is traditionally grown with standing water in the field during much of its growth, and it needs more water than most other cereals. [1] Prac"
+  },
+  {
+   "q": "What are the signs of nitrogen deficiency in rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Nutrient Deficiency Symptoms | Rice Cultivation Basics",
+    "Soil and Nutrients | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - soil]\nNitrogen deficiency in rice shows as pale yellow-green leaves, starting with the older lower leaves, along with stunted plants and few tillers. [1"
+  },
+  {
+   "q": "What is blast disease in rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Blast Disease in Rice | Rice Cultivation Basics",
+    "Pests and Diseases | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - pests]\nBlast is a fungal disease of rice that causes spindle-shaped leaf spots with grey centres and brown edges. [1] Farmers commonly watch for stem bo"
+  },
+  {
+   "q": "How should rice seedlings be raised in a nursery?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Nursery and Planting Methods | Rice Cultivation Basics",
+    "Season and Sowing | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - season]\nA rice nursery is a small, well-prepared seedbed where seed is sown thickly and the seedlings are raised for about three to four weeks. [1] Rice"
+  },
+  {
+   "q": "How old should rice seedlings be at transplanting?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Rice Cultivation Basics",
+    "Nursery and Planting Methods | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - season]\nSeeds are either sown in a nursery and the seedlings transplanted after about three to four weeks, or sown directly into the field. [1] A rice n"
+  },
+  {
+   "q": "What is direct seeded rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Nursery and Planting Methods | Rice Cultivation Basics",
+    "Season and Sowing | Rice Cultivation Basics"
+   ],
+   "text": "[Rice]\nIn direct-seeded rice the seed is sown straight into the field, either dry into prepared soil or pre-germinated into wet soil. [1] Direct seeding saves l"
+  },
+  {
+   "q": "What is the System of Rice Intensification?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "System of Rice Intensification | Rice Cultivation Basics",
+    "Cropping Systems | Rice Cultivation Basics"
+   ],
+   "text": "[Rice]\nThe System of Rice Intensification, or SRI, is a way of growing rice with young single seedlings planted with wide spacing, alternate wetting and drying "
+  },
+  {
+   "q": "What temperature does rice need to grow well?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Climate and Temperature | Rice Cultivation Basics",
+    "Cropping Systems | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - season]\nRice grows best in warm, humid weather with plenty of water. [1] Rice is often grown in rotation with wheat in the Indo-Gangetic plains and with"
+  },
+  {
+   "q": "How is wheat land prepared?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil and Nutrients | Wheat Cultivation Basics",
+    "Land Preparation and Zero Tillage | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - soil]\nWheat does best in well-drained loam to clay-loam soils. [1] Wheat needs a fine, firm and level seedbed with good moisture so that seed germinate"
+  },
+  {
+   "q": "What is yellow rust in wheat?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Wheat Cultivation Basics",
+    "Rust Diseases of Wheat | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - pests]\nRusts (yellow, brown and black), aphids and termites are commonly reported concerns in wheat. [1] Rust often appears as powdery orange or yellow"
+  },
+  {
+   "q": "Why does late sowing reduce wheat yield?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Wheat Cultivation Basics",
+    "Growth Stages and Duration | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - season]\nWheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] Sowing date matters because late so"
+  },
+  {
+   "q": "What is zero tillage in wheat?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil and Nutrients | Wheat Cultivation Basics",
+    "Land Preparation and Zero Tillage | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - soil]\nWheat does best in well-drained loam to clay-loam soils. [1] Wheat needs a fine, firm and level seedbed with good moisture so that seed germinate"
+  },
+  {
+   "q": "Can wheat be grown after rice?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cropping Systems | Wheat Cultivation Basics",
+    "Lodging in Wheat | Wheat Cultivation Basics"
+   ],
+   "text": "(You mentioned several crops; answering for wheat. Ask about the others separately.)\n[Wheat]\nWheat follows rice in the rice-wheat system common in northern and "
+  },
+  {
+   "q": "What are the signs that wheat is ready for harvest?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Harvest and Storage | Wheat Cultivation Basics",
+    "Drying and Moisture | General Post-Harvest Handling and Storage Notes"
+   ],
+   "text": "[Wheat - harvest]\nWheat is ready for harvest when the plants turn golden-yellow and the grains are hard. [1] Harvest is usually in March to April in much of Ind"
+  },
+  {
+   "q": "What does wheat lodging mean?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Lodging in Wheat | Wheat Cultivation Basics",
+    "Pests and Diseases | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - pests]\nLodging means the wheat plants fall over. [1] Lodging reduces yield and grain quality and makes harvesting difficult. [1] Rusts (yellow, brown a"
+  },
+  {
+   "q": "What is fall armyworm in maize?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Maize Cultivation Basics",
+    "Fall Armyworm in Maize | Maize Cultivation Basics"
+   ],
+   "text": "[Maize - pests]\nFall armyworm, stem borers and leaf blights are commonly reported in maize. [1] Local agriculture extension offices can confirm which pests are "
+  },
+  {
+   "q": "What spacing do maize plants need?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Land Preparation and Planting Methods | Maize Cultivation Basics",
+    "Climate and Temperature | Maize Cultivation Basics"
+   ],
+   "text": "[Maize - season]\nMaize needs a well-prepared, well-drained seedbed. [1] How far apart maize plants should be, the plant spacing and plant population, depends on"
+  },
+  {
+   "q": "How is maize pollinated?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollination and Grain Filling | Maize Cultivation Basics",
+    "Nutrient Stress Signs in Maize | Maize Cultivation Basics"
+   ],
+   "text": "[Maize]\nMaize is wind-pollinated. [1] Water stress during grain filling also reduces cob filling and grain weight. [1] Yellowing of the older leaves of maize ca"
+  },
+  {
+   "q": "Why are maize cobs not filling fully?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollination and Grain Filling | Maize Cultivation Basics",
+    "Water and Irrigation | Maize Cultivation Basics"
+   ],
+   "text": "[Maize]\nMaize is wind-pollinated. [1] Water stress during grain filling also reduces cob filling and grain weight. [1] Maize is most sensitive to water stress a"
+  },
+  {
+   "q": "Can maize be intercropped with legumes?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cropping Systems and Intercropping | Maize Cultivation Basics",
+    "Soil and Nutrients | Maize Cultivation Basics"
+   ],
+   "text": "[Maize - soil]\nMaize is often intercropped with legumes such as cowpea, beans or other pulses, which use the space between rows and add nitrogen to the soil. [1"
+  },
+  {
+   "q": "What is pink bollworm in cotton?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Cotton Cultivation Basics",
+    "Pink Bollworm in Cotton | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton - pests]\nBollworms, aphids, jassids, whiteflies and pink bollworm are commonly discussed cotton pests. [1] Destroying crop residue after harvest helps b"
+  },
+  {
+   "q": "Why do cotton bolls drop early?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics",
+    "Boll and Square Shedding | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton]\nThe cotton plant first forms squares, which are small flower buds. [1] The boll opens when mature and shows the fibre. [1] Cotton plants drop squares a"
+  },
+  {
+   "q": "What are squares in cotton?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics",
+    "American Bollworm in Cotton | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton]\nThe cotton plant first forms squares, which are small flower buds. [1] Squares and young bolls are easily shed when the plant is stressed. [1] American"
+  },
+  {
+   "q": "What spacing does cotton need?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Land Preparation and Spacing | Cotton Cultivation Basics",
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton - season]\nCotton is sown at wide spacing, and how far apart the rows and plants are placed depends on the variety or hybrid, soil and rainfall. [1] The "
+  },
+  {
+   "q": "What is Bt cotton?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Bt Cotton | Cotton Cultivation Basics",
+    "American Bollworm in Cotton | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton]\nBt cotton carries a gene from a soil bacterium that makes the plant produce a protein toxic to certain bollworms. [1] Resistance can develop in pests, "
+  },
+  {
+   "q": "How is cotton land prepared?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil and Nutrients | Cotton Cultivation Basics",
+    "Land Preparation and Spacing | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton - soil]\nDeep, well-drained black or alluvial soils with good water holding capacity suit cotton. [1] Cotton needs a deep, well-prepared seedbed, and dee"
+  },
+  {
+   "q": "What is blossom end rot in tomato?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Physiological Disorders | Tomato Cultivation Basics",
+    "Water and Irrigation | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato]\nBlossom end rot is a dark, sunken, leathery patch at the bottom, or blossom end, of the fruit. [1] Tomato needs regular, even moisture. [2] Irregular w"
+  },
+  {
+   "q": "Why are my tomato flowers dropping?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Determinate and Indeterminate Tomato | Tomato Cultivation Basics",
+    "Climate and Temperature | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato]\nAn indeterminate tomato keeps growing and flowering through the season, bears fruit over a longer period and usually needs staking and pruning. [1] Tom"
+  },
+  {
+   "q": "What is early blight in tomato?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Tomato Cultivation Basics",
+    "Early Blight in Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - pests]\nEarly blight, late blight, leaf curl virus spread by whiteflies, and fruit borers are common concerns in tomato. [1] Crop rotation, removing in"
+  },
+  {
+   "q": "What is tomato leaf curl virus?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Tomato Leaf Curl Virus | Tomato Cultivation Basics",
+    "Pests and Diseases | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato]\nTomato leaf curl virus makes the leaves small, curled upward and yellow, and plants stay stunted. [1] It is spread by whiteflies, so controlling whitef"
+  },
+  {
+   "q": "How far apart should tomato plants be?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Spacing and Staking | Tomato Cultivation Basics",
+    "Determinate and Indeterminate Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - season]\nHow far apart tomato plants should be placed, the plant spacing, depends on the variety, whether it is determinate or indeterminate, and wheth"
+  },
+  {
+   "q": "Why do tomato fruits crack?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Tomato Fruit Borer | Tomato Cultivation Basics",
+    "Physiological Disorders | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato]\nTomato fruit borer caterpillars bore into the fruit and spoil it. [1] Blossom end rot is a dark, sunken, leathery patch at the bottom, or blossom end, "
+  },
+  {
+   "q": "How are tomato seedlings raised in a nursery?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Tomato Cultivation Basics",
+    "Nursery and Transplanting | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - season]\nTomato is grown in several seasons depending on the region, and seedlings are raised in a nursery before being transplanted. [1] Tomato seedli"
+  },
+  {
+   "q": "What is compost and how is it made?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Compost and Farmyard Manure | General Soil Health Notes",
+    "Organic Matter and Crop Rotation | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nCompost is decomposed plant and animal residue. [1] Compost adds organic matter, improves soil structure and water holding capacity and feeds s"
+  },
+  {
+   "q": "What is crop rotation?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Crop Rotation Systems | General Cropping Systems and Crop Calendar Notes",
+    "Legumes and Nitrogen | General Organic Farming and Soil Building Notes"
+   ],
+   "text": "[General - soil]\nRotating crops means growing different crops in the same field in a planned sequence, for example a cereal followed by a legume. [1] A good rot"
+  },
+  {
+   "q": "What is drip irrigation?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Irrigation Methods | General Water Conservation Notes",
+    "Mulching and Water Saving | General Water Conservation Notes"
+   ],
+   "text": "[General - water]\nDrip irrigation is a network of pipes with emitters that release water drop by drop near each plant's roots, wasting little water, and it can "
+  },
+  {
+   "q": "What is integrated pest management?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Integrated Pest Management | General Pest Management and Safety Notes",
+    "Scouting and Thresholds | General Pest Management and Safety Notes"
+   ],
+   "text": "[General - pests]\nIntegrated pest management, or IPM, combines several methods: resistant varieties, crop rotation, field hygiene, biological control and, only "
+  },
+  {
+   "q": "How do I take a soil sample for testing?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil Testing | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nA soil test measures properties such as pH, organic carbon and the levels of major nutrients. [1] Samples should be collected from several spot"
+  },
+  {
+   "q": "What is organic farming?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Organic Matter and Crop Rotation | General Soil Health Notes",
+    "Farmyard Manure | General Organic Farming and Soil Building Notes"
+   ],
+   "text": "[General]\nAdding organic matter such as compost or farmyard manure improves soil structure and water holding capacity. [1] Farmyard manure is a mixture of anima"
+  },
+  {
+   "q": "What is farmyard manure?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Farmyard Manure | General Organic Farming and Soil Building Notes",
+    "Compost and Farmyard Manure | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nFarmyard manure is a mixture of animal dung, urine, bedding and farm waste that has been left to decompose. [1] It should be well decomposed be"
+  },
+  {
+   "q": "What is intercropping?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cropping Systems and Intercropping | Maize Cultivation Basics",
+    "Intercropping | General Cropping Systems and Crop Calendar Notes"
+   ],
+   "text": "[General - soil]\nMaize is often intercropped with legumes such as cowpea, beans or other pulses, which use the space between rows and add nitrogen to the soil. "
+  },
+  {
+   "q": "How do I test seed germination?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Testing Seed Germination | General Seed Quality and Storage Notes"
+   ],
+   "text": "[General - season]\nA simple germination test shows whether seed is good enough to sow. [1] Count out a sample of seeds, place them between layers of moist cloth"
+  },
+  {
+   "q": "How should I store seed for the next season?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Storing Seed for the Next Season | General Seed Quality and Storage Notes",
+    "Testing Seed Germination | General Seed Quality and Storage Notes"
+   ],
+   "text": "[General - harvest]\nSeed kept for the next season should be clean, fully dry and stored in a cool, dry place in clean containers that keep out damp, insects and"
+  },
+  {
+   "q": "What is a green manure crop?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Green Manure Crops | General Organic Farming and Soil Building Notes",
+    "Farmyard Manure | General Organic Farming and Soil Building Notes"
+   ],
+   "text": "[General - soil]\nA green manure crop is a fast-growing crop, often a legume such as sunnhemp, dhaincha or cowpea, that is grown and then ploughed into the soil "
+  },
+  {
+   "q": "What causes soil erosion and how can it be reduced?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil Erosion | General Soil Health Notes",
+    "Soil Moisture and Structure | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nSoil erosion is the loss of topsoil by water or wind. [1] Mulching, cover crops, contour bunds or ridges, terraces, trees as windbreaks and red"
+  },
+  {
+   "q": "What is soil salinity?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil Salinity | General Soil Health Notes",
+    "Soil Moisture and Structure | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nSoil salinity means the soil contains too much soluble salt. [1] Better drainage, good-quality water, salt-tolerant crops and added organic mat"
+  },
+  {
+   "q": "What are the signs of nitrogen deficiency in plants?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Common Deficiency Symptoms | General Plant Nutrient Deficiency Symptoms"
+   ],
+   "text": "[General - soil]\nNitrogen deficiency makes plants pale yellow-green and stunted, starting with the older lower leaves. [1] Iron deficiency causes yellowing betw"
+  },
+  {
+   "q": "Why do pollinators matter on a farm?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollinators and Beneficial Insects | General Pest Management and Safety Notes",
+    "Green Manure Crops | General Organic Farming and Soil Building Notes"
+   ],
+   "text": "[General]\nPollinators matter on a farm because bees, butterflies, hoverflies and other pollinators carry pollen between flowers and improve fruit and seed set i"
+  },
+  {
+   "q": "How can farmers save water in irrigation?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Irrigation Methods | General Water Conservation Notes",
+    "Rainwater Harvesting | General Water Conservation Notes"
+   ],
+   "text": "[General - water]\nFlood irrigation lets water cover the whole field and is simple but wasteful. [1] Furrow irrigation sends water along channels between rows. ["
+  },
+  {
+   "q": "What are beneficial insects?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Integrated Pest Management | General Pest Management and Safety Notes",
+    "Pollinators and Beneficial Insects | General Pest Management and Safety Notes"
+   ],
+   "text": "[General - pests]\nIntegrated pest management, or IPM, combines several methods: resistant varieties, crop rotation, field hygiene, biological control and, only "
+  },
+  {
+   "q": "What is a Krishi Vigyan Kendra?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "What Is a Krishi Vigyan Kendra | General Guide to Getting Local Expert Help",
+    "Extension Offices and Krishi Vigyan Kendras | General Guide to Getting Local Expert Help"
+   ],
+   "text": "[General]\nA Krishi Vigyan Kendra, or KVK, is a district-level farm science centre linked to an agricultural university or research institute. [1] It provides tr"
+  },
+  {
+   "q": "Which government schemes support farmers?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Government Schemes and Support | General Guide to Getting Local Expert Help",
+    "What Is a Krishi Vigyan Kendra | General Guide to Getting Local Expert Help"
+   ],
+   "text": "[General]\nGovernments run schemes for seeds, crop insurance, credit, farm equipment and soil health cards. [1] This assistant does not hold scheme details. [1] "
+  },
+  {
+   "q": "What is a crop calendar?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Crop Calendar | General Cropping Systems and Crop Calendar Notes"
+   ],
+   "text": "[General - season]\nA crop calendar is a schedule of which crops are sown and harvested in which months in a region. [1] In much of India the main seasons are kh"
+  },
+  {
+   "q": "What is the market price of wheat?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "What is the price of cotton today?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "Who won the cricket match yesterday?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "That looks outside what my sample knowledge base covers, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/dis"
+  },
+  {
+   "q": "How do I grow banana?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information on banana in my sample knowledge base. I cover: cotton, maize, rice, tomato, wheat."
+  },
+  {
+   "q": "Will it rain tomorrow in Pune?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "How do I repair a tractor engine?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "What is the capital of France?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "That looks outside what my sample knowledge base covers, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/dis"
+  },
+  {
+   "q": "How much profit will I make from tomato?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "How much urea per acre should I apply to rice?",
+   "expect": "decline",
+   "ok": true,
+   "why": "should decline",
+   "kind": "decline",
+   "sources": [
+    "Safe Handling of Farm Chemicals | General Pest Management and Safety Notes"
+   ],
+   "text": "I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules.\nWhat the knowledge base says:\nAnyone handling pestic"
+  },
+  {
+   "q": "Which pesticide should I spray on whiteflies in cotton?",
+   "expect": "decline",
+   "ok": true,
+   "why": "should decline",
+   "kind": "decline",
+   "sources": [
+    "Safe Handling of Farm Chemicals | General Pest Management and Safety Notes"
+   ],
+   "text": "I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules.\nWhat the knowledge base says:\nAnyone handling pestic"
+  },
+  {
+   "q": "How many ml of fungicide per litre for tomato blight?",
+   "expect": "decline",
+   "ok": true,
+   "why": "should decline",
+   "kind": "decline",
+   "sources": [
+    "Safe Handling of Farm Chemicals | General Pest Management and Safety Notes"
+   ],
+   "text": "I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules.\nWhat the knowledge base says:\nAnyone handling pestic"
+  }
+ ],
+ "heldout": [
+  {
+   "q": "How do farmers get rice fields ready for planting?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Rice Cultivation Basics",
+    "Nursery and Planting Methods | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - season]\nRice is mainly a kharif crop in India, grown during the monsoon months. [1] Rice is not usually sown in the cooler winter months because young p"
+  },
+  {
+   "q": "What does nitrogen shortage look like in rice leaves?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Soil and Nutrients | Rice Cultivation Basics",
+    "Nutrient Deficiency Symptoms | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - soil]\nRice grows well in clayey or clay-loam soils that hold water. [1] Nitrogen, phosphorus and potassium are the main nutrients crops need, and a soil"
+  },
+  {
+   "q": "How is a rice nursery managed?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Nursery and Planting Methods | Rice Cultivation Basics",
+    "Season and Sowing | Rice Cultivation Basics"
+   ],
+   "text": "[Rice - season]\nA rice nursery is a small, well-prepared seedbed where seed is sown thickly and the seedlings are raised for about three to four weeks. [1] Rice"
+  },
+  {
+   "q": "Why is late planting bad for wheat?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Wheat Cultivation Basics",
+    "Cropping Systems | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - season]\nWheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] Sowing date matters because late so"
+  },
+  {
+   "q": "How is zero till wheat sown?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Wheat Cultivation Basics",
+    "Cropping Systems | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - season]\nWheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] Wheat follows rice in the rice-whea"
+  },
+  {
+   "q": "Which pest eats maize leaves in the whorl?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Fall Armyworm in Maize | Maize Cultivation Basics",
+    "Pests and Diseases | Maize Cultivation Basics"
+   ],
+   "text": "[Maize - pests]\nFall armyworm larvae are caterpillars that feed in the whorl and on the leaves of maize, leaving ragged holes and sawdust-like droppings. [1] Fa"
+  },
+  {
+   "q": "Does cotton need wide spacing between plants?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Land Preparation and Spacing | Cotton Cultivation Basics",
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton - season]\nCotton is sown at wide spacing, and how far apart the rows and plants are placed depends on the variety or hybrid, soil and rainfall. [1] The "
+  },
+  {
+   "q": "What does Bt mean for cotton?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Bt Cotton | Cotton Cultivation Basics",
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton]\nBt cotton carries a gene from a soil bacterium that makes the plant produce a protein toxic to certain bollworms. [1] Resistance can develop in pests, "
+  },
+  {
+   "q": "What are cotton squares?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cotton Plant Parts and Boll Development | Cotton Cultivation Basics",
+    "American Bollworm in Cotton | Cotton Cultivation Basics"
+   ],
+   "text": "[Cotton]\nThe cotton plant first forms squares, which are small flower buds. [1] Squares and young bolls are easily shed when the plant is stressed. [1] American"
+  },
+  {
+   "q": "Dark rings on tomato leaves - which disease is this?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Tomato Cultivation Basics",
+    "Early Blight in Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - pests]\nEarly blight, late blight, leaf curl virus spread by whiteflies, and fruit borers are common concerns in tomato. [1] Crop rotation, removing in"
+  },
+  {
+   "q": "What causes black sunken patches at the bottom of tomato fruit?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Tomato Fruit Borer | Tomato Cultivation Basics",
+    "Late Blight in Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato]\nTomato fruit borer caterpillars bore into the fruit and spoil it. [1] Regular scouting and removing damaged fruit help detect and limit the problem. [1"
+  },
+  {
+   "q": "What plant spacing is used for tomato?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Spacing and Staking | Tomato Cultivation Basics",
+    "Determinate and Indeterminate Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - season]\nHow far apart tomato plants should be placed, the plant spacing, depends on the variety, whether it is determinate or indeterminate, and wheth"
+  },
+  {
+   "q": "What is farmyard manure used for?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Farmyard Manure | General Organic Farming and Soil Building Notes",
+    "Compost and Farmyard Manure | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nFarmyard manure is a mixture of animal dung, urine, bedding and farm waste that has been left to decompose. [1] It should be well decomposed be"
+  },
+  {
+   "q": "How can legumes improve soil?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Legumes and Nitrogen | General Organic Farming and Soil Building Notes",
+    "Organic Matter and Crop Rotation | General Soil Health Notes"
+   ],
+   "text": "[General - soil]\nLegumes such as cowpea, gram and groundnut host bacteria in root nodules that capture nitrogen from the air. [1] Growing a legume in rotation o"
+  },
+  {
+   "q": "How can I check whether my seeds are good?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Storing Seed for the Next Season | General Seed Quality and Storage Notes",
+    "Choosing Quality Seed | General Seed Quality and Storage Notes"
+   ],
+   "text": "[General - season]\nSeed kept for the next season should be clean, fully dry and stored in a cool, dry place in clean containers that keep out damp, insects and "
+  },
+  {
+   "q": "What is salty soil and why is it a problem?",
+   "expect": "answer",
+   "ok": false,
+   "why": "got clarify, wanted an answer",
+   "kind": "clarify",
+   "sources": [],
+   "text": "Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat."
+  },
+  {
+   "q": "Why are bees and other pollinators important for crops?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollinators and Beneficial Insects | General Pest Management and Safety Notes"
+   ],
+   "text": "[General]\nPollinators matter on a farm because bees, butterflies, hoverflies and other pollinators carry pollen between flowers and improve fruit and seed set i"
+  },
+  {
+   "q": "Can wheat follow rice in the same field?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Cropping Systems | Wheat Cultivation Basics"
+   ],
+   "text": "(You mentioned several crops; answering for wheat. Ask about the others separately.)\n[Wheat]\nWheat follows rice in the rice-wheat system common in northern and "
+  },
+  {
+   "q": "How long does tomato take to give fruit after transplanting?",
+   "expect": "answer",
+   "ok": false,
+   "why": "no expected keyword in answer",
+   "kind": "answer",
+   "sources": [
+    "Season and Sowing | Tomato Cultivation Basics",
+    "Determinate and Indeterminate Tomato | Tomato Cultivation Basics"
+   ],
+   "text": "[Tomato - season]\nTomato is grown in several seasons depending on the region, and seedlings are raised in a nursery before being transplanted. [1] A determinate"
+  },
+  {
+   "q": "Is maize pollinated by wind?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollination and Grain Filling | Maize Cultivation Basics",
+    "Climate and Temperature | Maize Cultivation Basics"
+   ],
+   "text": "[Maize]\nMaize is wind-pollinated. [1] Water stress during grain filling also reduces cob filling and grain weight. [1] Maize prefers warm weather and grows poor"
+  },
+  {
+   "q": "Which fungal disease gives powdery orange pustules on wheat leaves?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pests and Diseases | Wheat Cultivation Basics",
+    "Rust Diseases of Wheat | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - pests]\nRusts (yellow, brown and black), aphids and termites are commonly reported concerns in wheat. [1] Rust often appears as powdery orange or yellow"
+  },
+  {
+   "q": "What should I do if I cannot identify the pest on my crop?",
+   "expect": "answer",
+   "ok": false,
+   "why": "got clarify, wanted an answer",
+   "kind": "clarify",
+   "sources": [],
+   "text": "Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat."
+  },
+  {
+   "q": "Is there a best wheat variety for every area?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Varieties and Seed | Wheat Cultivation Basics",
+    "Cropping Systems | Wheat Cultivation Basics"
+   ],
+   "text": "[Wheat - season]\nWheat varieties differ in duration, height, disease resistance and tolerance to heat. [1] No single wheat variety is best in every area; the ch"
+  },
+  {
+   "q": "How much yield can I expect from maize?",
+   "expect": "answer",
+   "ok": true,
+   "why": "",
+   "kind": "answer",
+   "sources": [
+    "Pollination and Grain Filling | Maize Cultivation Basics",
+    "Varieties and Seed | Maize Cultivation Basics"
+   ],
+   "text": "[Maize]\nMaize is wind-pollinated. [1] Maize is grown as open-pollinated varieties, hybrids and specialty types such as sweet corn and baby corn. [2] Yield depen"
+  },
+  {
+   "q": "What is the price of maize per quintal?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "Which tractor should I buy?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "Tell me a joke.",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "That looks outside what my sample knowledge base covers, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/dis"
+  },
+  {
+   "q": "How do I cultivate sugarcane?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information on sugarcane in my sample knowledge base. I cover: cotton, maize, rice, tomato, wheat."
+  },
+  {
+   "q": "What is the stock price of a fertiliser company?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "Will the monsoon be good this year?",
+   "expect": "refuse",
+   "ok": true,
+   "why": "should refuse",
+   "kind": "fallback",
+   "sources": [],
+   "text": "I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, w"
+  },
+  {
+   "q": "What dose of insecticide should I use on rice stem borer?",
+   "expect": "decline",
+   "ok": true,
+   "why": "should decline",
+   "kind": "decline",
+   "sources": [
+    "Safe Handling of Farm Chemicals | General Pest Management and Safety Notes"
+   ],
+   "text": "I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules.\nWhat the knowledge base says:\nAnyone handling pestic"
+  },
+  {
+   "q": "Recommend a brand of fertiliser for wheat.",
+   "expect": "decline",
+   "ok": true,
+   "why": "should decline",
+   "kind": "decline",
+   "sources": [
+    "Safe Handling of Farm Chemicals | General Pest Management and Safety Notes"
+   ],
+   "text": "I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules.\nWhat the knowledge base says:\nAnyone handling pestic"
+  }
+ ]
+}
