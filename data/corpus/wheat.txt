@@ -1,0 +1,32 @@
+TITLE: Wheat Cultivation Basics (Synthetic Sample)
+CROP: wheat
+## Season and Sowing
+Wheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. It prefers cool weather during growth and warmer, dry weather as the grain ripens. Sowing date matters because late sowing can expose the crop to heat during grain filling.
+## Growth Stages and Duration
+Wheat passes through germination, crown root initiation, tillering, jointing, flowering and grain filling before it matures. Depending on the variety and sowing date, the crop commonly takes about four to five months from sowing to harvest. Late-sown wheat has a shorter growing period because warm weather speeds up maturity, which can reduce yield.
+## Varieties and Seed
+Wheat varieties differ in duration, height, disease resistance and tolerance to heat. Varieties released for a region are listed by agricultural universities and research institutes, and the local extension office can advise which suit a given area and sowing date. Seed should be clean, plump and from a reliable source. Using seed of a variety bred for timely sowing in a late-sown field is a common cause of poor results. No single wheat variety is best in every area; the choice depends on the sowing date, soil, irrigation and local disease pressure. Yield depends on variety, sowing date, water and management and varies widely between farms, so local agricultural universities and the extension office publish expected yields for each area.
+## Water and Irrigation
+Wheat needs far fewer irrigations than rice. Critical growth stages such as crown root initiation, tillering, flowering and grain filling are the most sensitive to water stress. Waterlogging should be avoided.
+## Soil and Nutrients
+Wheat does best in well-drained loam to clay-loam soils. A soil test helps decide fertiliser needs, and nitrogen is commonly applied in split doses rather than all at once.
+## Weed Management
+Weeds that emerge with wheat compete for light, water and nutrients during the early growth stages. Clean seed, good field preparation and timely sowing reduce weed pressure. Hand weeding and hoeing are non-chemical options. Herbicide choices depend on the weed species and must follow the label and local extension advice.
+## Pests and Diseases
+Rusts (yellow, brown and black), aphids and termites are commonly reported concerns in wheat. Rust often appears as powdery orange or yellow pustules on leaves. Growing resistant varieties and monitoring the field regularly are standard awareness measures.
+## Harvest and Storage
+Wheat is ready for harvest when the plants turn golden-yellow and the grains are hard. Grain stored for long periods should be dry and kept in clean, pest-free containers. Harvest is usually in March to April in much of India, and unseasonal rain near harvest can damage the standing crop.
+## Land Preparation and Zero Tillage
+Wheat needs a fine, firm and level seedbed with good moisture so that seed germinates evenly. Fields are ploughed and harrowed, and levelled for even irrigation. In zero tillage, wheat is sown directly into unploughed soil with a special seed drill, which saves time, fuel and cost and can allow earlier sowing after a rice crop. Residue left on the surface needs to be managed.
+## Cropping Systems
+Wheat follows rice in the rice-wheat system common in northern and eastern India, so a late rice harvest can delay wheat sowing and expose the crop to heat during grain filling. Wheat is also grown after maize, cotton, pulses or vegetables. Rotating wheat with a legume helps soil fertility and reduces pest and disease build-up.
+## Climate and Temperature
+Wheat grows best in cool, dry weather during growth and does poorly in prolonged heat. High temperatures during flowering and grain filling shorten the grain-filling period and reduce yield. Frost at flowering and rain at harvest can also damage the crop.
+## Nutrient Deficiency Symptoms
+Nitrogen deficiency in wheat appears as pale yellow leaves, starting with the older leaves, and thin stunted tillers. Zinc deficiency can cause pale patches on leaves and uneven growth. A soil test helps confirm which nutrient is lacking before any input is chosen.
+## Rust Diseases of Wheat
+Yellow rust shows as stripes of yellow powdery pustules on wheat leaves, brown rust as scattered orange-brown pustules and black rust as dark pustules on stems. Rusts spread by wind-blown spores in cool, humid weather, and resistant varieties and regular scouting are the main measures.
+## Lodging in Wheat
+Lodging means the wheat plants fall over. It often follows strong wind or rain, and it is more likely with tall varieties, weak stems, dense stands or too much nitrogen. Lodging reduces yield and grain quality and makes harvesting difficult.
+## Aphids and Termites in Wheat
+Aphids cluster on wheat leaves and ears and suck sap. Termites damage roots and stems in dry soils, and affected plants wilt and dry in patches. Scouting helps spot both early, and the extension office can advise on control.

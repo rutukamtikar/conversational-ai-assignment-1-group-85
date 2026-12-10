@@ -1,0 +1,6 @@
+TITLE: General Plant Nutrient Deficiency Symptoms (Synthetic Sample)
+CROP: general
+## Common Deficiency Symptoms
+Nitrogen deficiency makes plants pale yellow-green and stunted, starting with the older lower leaves. Phosphorus deficiency can make leaves dark green or purplish and slow growth in young plants. Potassium deficiency causes yellowing and scorching along the edges of older leaves. Iron deficiency causes yellowing between the veins of the youngest leaves. Zinc deficiency causes pale patches and stunting.
+## Confirming the Cause
+Yellow leaves can also be caused by waterlogging, drought, disease or pests, so symptoms alone are not enough. A soil test or leaf test and advice from the local extension office help confirm which nutrient is lacking before any input is chosen.

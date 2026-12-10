@@ -1,0 +1,36 @@
+TITLE: Rice Cultivation Basics (Synthetic Sample)
+CROP: rice
+## Season and Sowing
+Rice is mainly a kharif crop in India, grown during the monsoon months. Seeds are either sown in a nursery and the seedlings transplanted after about three to four weeks, or sown directly into the field. Transplanting generally gives a uniform plant stand, while direct seeding saves labour. Rice is not usually sown in the cooler winter months because young plants are sensitive to cold, although a dry-season crop is grown in some irrigated areas.
+## Growth Stages and Duration
+Rice passes through the seedling, tillering, panicle initiation, flowering and grain-filling stages before it ripens. Depending on the variety, the crop commonly takes about three to five months from sowing to harvest. Short-duration varieties mature earlier and long-duration varieties later. Transplanted rice needs extra time to recover after the seedlings are moved.
+## Varieties and Seed
+Rice varieties differ in duration, height, grain type and tolerance to flooding, drought, salinity and diseases. Improved and hybrid varieties are released by research institutes and state agriculture universities. A variety suited to the local season and soil should be chosen after consulting the local extension office. Seed should come from a reliable source and be clean, and seed saved from a diseased crop can carry disease into the next season. No single rice variety is best in every area; the choice depends on the season, soil, water supply and local disease pressure. Yield varies widely between fields and seasons, so expected yield for an area should be taken from the local extension office or agricultural university.
+## Water and Irrigation
+Rice is traditionally grown with standing water in the field during much of its growth, and it needs more water than most other cereals. Practices such as alternate wetting and drying can reduce the amount of water used. Fields should be drained before harvest so that grain ripens evenly and machinery can enter.
+## Soil and Nutrients
+Rice grows well in clayey or clay-loam soils that hold water. Nitrogen, phosphorus and potassium are the main nutrients crops need, and a soil test shows what a field actually lacks. Organic matter such as farmyard manure improves soil structure. Very saline or very alkaline soils can reduce yield unless a tolerant variety is used.
+## Weed Management
+Weeds compete with rice for light, nutrients and water, especially in the first weeks after sowing or transplanting. Standing water in the field suppresses many weeds. Hand weeding, mechanical weeders and good field levelling are common non-chemical options. Any herbicide use should follow the product label and local extension advice.
+## Pests and Diseases
+Farmers commonly watch for stem borers, leaf folders, planthoppers, blast and bacterial leaf blight in rice. Regular field scouting helps spot problems early. Resistant varieties and balanced fertilization reduce the risk of disease.
+## Harvest and Storage
+Rice is harvested when most grains in the panicle have turned golden and hard. Grain should be dried to a safe moisture level before storage to prevent mould and insect damage. Storage bags should be kept off damp floors.
+## Land Preparation and Puddling
+Before transplanting, rice land is prepared by ploughing and levelling so that water spreads evenly. For transplanted rice the field is usually puddled, which means working the flooded soil into a soft mud. Puddling reduces water loss through the soil, helps control weeds and makes transplanting easier. Good levelling and well-repaired bunds help the field hold water uniformly.
+## Nursery and Planting Methods
+A rice nursery is a small, well-prepared seedbed where seed is sown thickly and the seedlings are raised for about three to four weeks. Healthy seedlings are pulled gently and transplanted into the puddled field. In direct-seeded rice the seed is sown straight into the field, either dry into prepared soil or pre-germinated into wet soil. Direct seeding saves labour and nursery work but needs careful weed and water management.
+## System of Rice Intensification
+The System of Rice Intensification, or SRI, is a way of growing rice with young single seedlings planted with wide spacing, alternate wetting and drying instead of continuous flooding, frequent weeding with a mechanical weeder and plenty of organic matter. Supporters report lower seed and water use, but results vary between fields and the method needs careful management.
+## Nutrient Deficiency Symptoms
+Nitrogen deficiency in rice shows as pale yellow-green leaves, starting with the older lower leaves, along with stunted plants and few tillers. Zinc deficiency causes brown spots and stunting in young plants soon after transplanting. A soil test or advice from the local extension office should confirm the cause before any input is chosen.
+## Climate and Temperature
+Rice grows best in warm, humid weather with plenty of water. Growth slows in cold weather, and very high temperatures at flowering can leave grains unfilled. Cloudy weather during grain filling reduces yield.
+## Cropping Systems
+Rice is often grown in rotation with wheat in the Indo-Gangetic plains and with pulses or vegetables in other areas. In the rice-wheat system, wheat is sown after the rice harvest, so a late rice harvest can delay wheat sowing.
+## Blast Disease in Rice
+Blast is a fungal disease of rice that causes spindle-shaped leaf spots with grey centres and brown edges. It can also affect the neck of the panicle, which breaks and leaves empty grains. It spreads in humid weather and with heavy nitrogen, and resistant varieties are the main defence.
+## Bacterial Leaf Blight in Rice
+Bacterial leaf blight makes the leaf tips of rice turn yellow and dry along the edges, and it can spread across the whole leaf. It spreads through water and wounds, especially after storms, and resistant varieties and clean seed reduce the risk.
+## Stem Borers in Rice
+Rice stem borer larvae tunnel inside the stem. In young plants this kills the central shoot, called a dead heart, and later it causes white empty panicles. Regular scouting and removing affected tillers help detect the problem early.

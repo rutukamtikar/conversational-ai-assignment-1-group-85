@@ -1,0 +1,8 @@
+TITLE: General Cropping Systems and Crop Calendar Notes (Synthetic Sample)
+CROP: general
+## Intercropping
+Intercropping means growing two or more crops together in the same field, for example in alternate rows or strips. It makes better use of land, light and water, spreads risk and can reduce pest build-up, but the crops must be chosen so that they do not compete too strongly. A cereal with a legume is a common combination.
+## Crop Calendar
+A crop calendar is a schedule of which crops are sown and harvested in which months in a region. In much of India the main seasons are kharif, which is sown with the monsoon, rabi, which is sown in the cooler months after the monsoon, and a shorter summer or zaid season. The local extension office or agricultural university can provide a calendar for a district.
+## Crop Rotation Systems
+Rotating crops means growing different crops in the same field in a planned sequence, for example a cereal followed by a legume. A good rotation breaks pest and disease cycles, balances nutrient use and can reduce weeds. Growing the same crop in the same field every season usually increases pest and disease pressure.
