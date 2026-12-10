@@ -1,0 +1,52 @@
+# Scenario S3 (test T3) - L3 multi-turn context (crop/topic carry-over) + L6/L7-L8
+# Run at 2026-12-09 08:26:11  (real, unedited output of src/agri_navigator)
+
+You: Tell me about the harvest of rice
+Bot [answer]: [Rice - harvest]
+Rice is harvested when most grains in the panicle have turned golden and hard. [1] Storage bags should be kept off damp floors. [1] In the rice-wheat system, wheat is sown after the rice harvest, so a late rice harvest can delay wheat sowing. [2]
+Sources: [1] Rice Cultivation Basics (Synthetic Sample) > Harvest and Storage; [2] Rice Cultivation Basics (Synthetic Sample) > Cropping Systems
+  Trace:
+   - validate_input: ok
+   - nlu: crops=['rice'] topic=harvest unsupported=[]
+   - state: crop None -> rice
+   - retrieve[0] initial: crop_filter=rice best_score=0.72
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Rice Cultivation Basics (Synthetic Sample) > Harvest and Storage  0.83 / 0.4 / 0.72
+   - Rice Cultivation Basics (Synthetic Sample) > Cropping Systems  0.7 / 0.32 / 0.51
+   - General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Drying and Moisture  0.7 / 0.08 / 0.49
+
+You: And for cotton?
+Bot [answer]: [Cotton - harvest]
+Cotton is picked by hand in several rounds as the bolls open. [1] Picking should be done when bolls are fully open and dry, and the picked cotton should be kept free of leaves and trash to preserve fibre quality. [1] Store the picked cotton in a dry place. [1]
+Sources: [1] Cotton Cultivation Basics (Synthetic Sample) > Harvest and Storage
+  Trace:
+   - validate_input: ok
+   - nlu: crops=['cotton'] topic=None unsupported=[]
+   - state: crop rice -> cotton
+   - state: reusing previous topic 'harvest'
+   - retrieve[0] initial: crop_filter=cotton best_score=0.71
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Cotton Cultivation Basics (Synthetic Sample) > Harvest and Storage  0.89 / 0.34 / 0.71
+   - General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Handling Harvested Produce  0.57 / 0.07 / 0.42
+   - General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Drying and Moisture  0.58 / 0.06 / 0.42
+
+You: How should I store it?
+Bot [answer]: [Cotton - harvest]
+Cotton is picked by hand in several rounds as the bolls open. [1] Store the picked cotton in a dry place. [1] Grain should be checked regularly for heat, mould, insects and rodents, because problems spread quickly in a closed store. [2]
+Sources: [1] Cotton Cultivation Basics (Synthetic Sample) > Harvest and Storage; [2] General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Safe Storage and Hygiene
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=harvest unsupported=[]
+   - state: using remembered crop 'cotton'
+   - retrieve-probe[0] raw text: best_score=0.60
+   - retrieve[0] initial: crop_filter=cotton best_score=0.68
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Cotton Cultivation Basics (Synthetic Sample) > Harvest and Storage  0.84 / 0.32 / 0.68
+   - General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Safe Storage and Hygiene  0.7 / 0.1 / 0.5
+   - General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Drying and Moisture  0.73 / 0.07 / 0.5

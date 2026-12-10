@@ -1,0 +1,18 @@
+# Scenario S1 (test T1) - L6 + L7-L8 (filtered retrieval, citation)
+# Run at 2026-12-09 08:26:11  (real, unedited output of src/agri_navigator)
+
+You: When should wheat be sown?
+Bot [answer]: [Wheat - season]
+Wheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] Wheat follows rice in the rice-wheat system common in northern and eastern India, so a late rice harvest can delay wheat sowing and expose the crop to heat during grain filling. [2] Wheat is also grown after maize, cotton, pulses or vegetables. [2]
+Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Season and Sowing; [2] Wheat Cultivation Basics (Synthetic Sample) > Cropping Systems
+  Trace:
+   - validate_input: ok
+   - nlu: crops=['wheat'] topic=season unsupported=[]
+   - state: crop None -> wheat
+   - retrieve[0] initial: crop_filter=wheat best_score=0.59
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Wheat Cultivation Basics (Synthetic Sample) > Season and Sowing  0.82 / 0.16 / 0.59
+   - Wheat Cultivation Basics (Synthetic Sample) > Cropping Systems  0.86 / 0.24 / 0.55
+   - Wheat Cultivation Basics (Synthetic Sample) > Growth Stages and Duration  0.53 / 0.15 / 0.44

@@ -1,0 +1,38 @@
+# Scenario S4 (test T4) - L6 + L7-L8 (routing to general documents)
+# Run at 2026-12-09 08:26:11  (real, unedited output of src/agri_navigator)
+
+You: What is soil pH and why does it matter?
+Bot [answer]: [General - soil]
+Soil pH is a measure of how acidic or alkaline a soil is, on a scale where 7 is neutral. [1] Most crops grow best in soils that are roughly between pH 6 and 7.5, because nutrient availability to plant roots changes with pH. [1] Very acidic or very alkaline soils can limit crop growth. [1]
+Sources: [1] General Soil Health Notes (Synthetic Sample) > Soil pH
+Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=soil unsupported=[]
+   - retrieve-probe[0] raw text: best_score=0.71
+   - decide: general question (general 0.71 beats crop-specific 0.63)
+   - retrieve[0] initial: crop_filter=None best_score=0.71
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - General Soil Health Notes (Synthetic Sample) > Soil pH  0.87 / 0.36 / 0.71
+   - Tomato Cultivation Basics (Synthetic Sample) > Soil and Nutrients  0.91 / 0.15 / 0.63
+   - Maize Cultivation Basics (Synthetic Sample) > Soil and Nutrients  0.87 / 0.08 / 0.57
+
+You: How do I get my soil tested?
+Bot [answer]: [General - soil]
+A soil test measures properties such as pH, organic carbon and the levels of major nutrients. [1] Samples should be collected from several spots in a field and mixed before testing so that the result represents the whole field. [1] Many state agriculture departments and Krishi Vigyan Kendras offer soil testing services. [1]
+Sources: [1] General Soil Health Notes (Synthetic Sample) > Soil Testing
+Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=soil unsupported=[]
+   - retrieve-probe[0] raw text: best_score=0.66
+   - decide: general question (general 0.66 beats crop-specific 0.62)
+   - retrieve[0] initial: crop_filter=None best_score=0.66
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - General Soil Health Notes (Synthetic Sample) > Soil Testing  0.8 / 0.31 / 0.66
+   - Wheat Cultivation Basics (Synthetic Sample) > Soil and Nutrients  0.82 / 0.22 / 0.62
+   - Maize Cultivation Basics (Synthetic Sample) > Soil and Nutrients  0.8 / 0.24 / 0.62

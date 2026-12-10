@@ -1,0 +1,45 @@
+# Scenario S2 (test T2) - L3 state + agentic clarification + L6/L7-L8
+# Run at 2026-12-09 08:26:11  (real, unedited output of src/agri_navigator)
+
+You: How much water does it need?
+Bot [clarify]: Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=water unsupported=[]
+   - retrieve-probe[0] raw text: best_score=0.54
+   - decide: ambiguous (crops ['cotton', 'rice', 'tomato'], top lexical match 0.08) -> ask clarification
+
+You: tomato
+Bot [answer]: [Tomato - water]
+Tomato needs regular, even moisture. [1] Flood irrigation lets water cover the whole field and is simple but wasteful. [2] Sprinkler irrigation sprays water like rain. [2]
+Sources: [1] Tomato Cultivation Basics (Synthetic Sample) > Water and Irrigation; [2] General Water Conservation Notes (Synthetic Sample) > Irrigation Methods
+  Trace:
+   - validate_input: ok
+   - nlu: crops=['tomato'] topic=None unsupported=[]
+   - state: clarification answered, resuming 'How much water does it need?'
+   - state: crop None -> tomato
+   - retrieve[0] initial: crop_filter=tomato best_score=0.70
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Tomato Cultivation Basics (Synthetic Sample) > Water and Irrigation  0.91 / 0.28 / 0.7
+   - General Water Conservation Notes (Synthetic Sample) > Irrigation Methods  0.87 / 0.09 / 0.58
+   - General Water Conservation Notes (Synthetic Sample) > Mulching and Water Saving  0.73 / 0.07 / 0.5
+
+You: What about pests?
+Bot [answer]: [Tomato - pests]
+Early blight, late blight, leaf curl virus spread by whiteflies, and fruit borers are common concerns in tomato. [1] Crop rotation, removing infected plants and avoiding overhead watering reduce disease spread. [1] Early blight is a fungal disease of tomato with dark brown spots that have concentric rings like a target, usually on the older leaves first and often with a yellow halo. [2]
+Sources: [1] Tomato Cultivation Basics (Synthetic Sample) > Pests and Diseases; [2] Tomato Cultivation Basics (Synthetic Sample) > Early Blight in Tomato
+Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=pests unsupported=[]
+   - state: using remembered crop 'tomato'
+   - retrieve-probe[0] raw text: best_score=0.58
+   - retrieve[0] initial: crop_filter=tomato best_score=0.56
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Tomato Cultivation Basics (Synthetic Sample) > Pests and Diseases  0.7 / 0.23 / 0.56
+   - Tomato Cultivation Basics (Synthetic Sample) > Early Blight in Tomato  0.65 / 0.07 / 0.46
+   - General Pest Management and Safety Notes (Synthetic Sample) > Scouting and Thresholds  0.59 / 0.11 / 0.45

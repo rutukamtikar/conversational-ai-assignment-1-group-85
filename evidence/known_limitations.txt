@@ -1,0 +1,50 @@
+# Known-limitation probes, real run 2026-12-09 08:26:13
+
+[L1] Observed weakness: only one crop is handled per turn
+You: Compare water needs of wheat and rice
+Bot [answer]: (You mentioned several crops; answering for wheat. Ask about the others separately.)
+[Wheat - water]
+Wheat needs far fewer irrigations than rice. [1] Flood irrigation lets water cover the whole field and is simple but wasteful. [2] Sprinkler irrigation sprays water like rain. [2]
+Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Water and Irrigation; [2] General Water Conservation Notes (Synthetic Sample) > Irrigation Methods
+
+[L2] Observed weakness: typos in crop names are not recognised; the question is now treated as a general sowing question and answered from the general crop-calendar note instead of asking which crop
+You: whaet sowing time
+Bot [answer]: [General - season]
+A crop calendar is a schedule of which crops are sown and harvested in which months in a region. [1] In much of India the main seasons are kharif, which is sown with the monsoon, rabi, which is sown in the cooler months after the monsoon, and a shorter summer or zaid season. [1] Choosing a sowing time that avoids the hottest or coldest weeks of the season, and using varieties suited to the area, lowers the risk. [2]
+Sources: [1] General Cropping Systems and Crop Calendar Notes (Synthetic Sample) > Crop Calendar; [2] General Weather and Climate Risk Notes (Synthetic Sample) > Heat and Cold Stress
+
+[L3] Observed weakness: Hindi/Hinglish: the crop alias 'gehu' is recognised but the rest is not, so the bot says 'not found' (over-refusal); English only
+You: gehu kab boya jata hai
+Bot [fallback]: I don't have information about that for wheat in my sample knowledge base, so I won't guess. I can cover sowing season, water, soil and nutrients, pests and diseases, or harvest and storage.
+
+[L4] Observed weakness: vocabulary mismatch: the notes say 'blossom end rot' and 'dark, sunken, leathery patch at the blossom end', but the dense LSA embedding and TF-IDF do not link these paraphrases, so an unrelated tomato note (fruit borer) is returned. A pretrained neural embedding model would likely help
+You: What causes black sunken patches at the bottom of tomato fruit?
+Bot [answer]: [Tomato]
+Tomato fruit borer caterpillars bore into the fruit and spoil it. [1] Regular scouting and removing damaged fruit help detect and limit the problem. [1] Late blight causes large water-soaked patches on tomato leaves and fruit in cool, wet weather and can spread very fast. [2]
+Sources: [1] Tomato Cultivation Basics (Synthetic Sample) > Tomato Fruit Borer; [2] Tomato Cultivation Basics (Synthetic Sample) > Late Blight in Tomato
+
+[L5] Observed weakness: the notes use 'soil salinity' / 'soluble salt'; the lay word 'salty' is not matched, so the router sees weak evidence and asks for a crop instead of answering from the general soil note
+You: What is salty soil and why is it a problem?
+Bot [clarify]: Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat.
+
+[L6] Observed weakness: the germination-test note exists, but the question uses different words, so a different seed note (storage / quality) is returned and the answer does not explain the test
+You: How can I check whether my seeds are good?
+Bot [answer]: [General - season]
+Seed kept for the next season should be clean, fully dry and stored in a cool, dry place in clean containers that keep out damp, insects and rodents. [1] Seed from a diseased or poorly grown crop should not be saved, and hybrid seed does not breed true so fresh seed is usually bought each season. [1] Quality seed is clean, free of damaged or discoloured grains, true to its variety and from a reliable and authorised source. [2]
+Sources: [1] General Seed Quality and Storage Notes (Synthetic Sample) > Storing Seed for the Next Season; [2] General Seed Quality and Storage Notes (Synthetic Sample) > Choosing Quality Seed
+
+[L7] Observed weakness: the 'extension offices' note describes taking a sample or photograph, but with no crop named the router asks which crop instead of answering from the general note
+You: What should I do if I cannot identify the pest on my crop?
+Bot [clarify]: Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat.
+
+[L8] Observed weakness: the Growth Stages note has the answer, but the Season and Sowing note ranks first and the extractive answer picks other sentences
+You: How long does tomato take to give fruit after transplanting?
+Bot [answer]: [Tomato - season]
+Tomato is grown in several seasons depending on the region, and seedlings are raised in a nursery before being transplanted. [1] A determinate tomato is a bushy type that stops growing at a set height, flowers and fruits over a short period and is often grown with little staking. [2] An indeterminate tomato keeps growing and flowering through the season, bears fruit over a longer period and usually needs staking and pruning. [2]
+Sources: [1] Tomato Cultivation Basics (Synthetic Sample) > Season and Sowing; [2] Tomato Cultivation Basics (Synthetic Sample) > Determinate and Indeterminate Tomato
+
+[L9] Observed weakness: no variety ranking exists in the notes (deliberately); the answer says no single variety is best, but extractive answers may also include loosely related sentences
+You: Which variety of wheat gives the highest yield?
+Bot [answer]: [Wheat - season]
+Wheat varieties differ in duration, height, disease resistance and tolerance to heat. [1] No single wheat variety is best in every area; the choice depends on the sowing date, soil, irrigation and local disease pressure. [1] Late-sown wheat has a shorter growing period because warm weather speeds up maturity, which can reduce yield. [2]
+Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Varieties and Seed; [2] Wheat Cultivation Basics (Synthetic Sample) > Growth Stages and Duration

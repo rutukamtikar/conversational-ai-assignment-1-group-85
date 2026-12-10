@@ -1,0 +1,279 @@
+[
+  {
+    "id": "T1",
+    "kind": "functional",
+    "scenario": "S1",
+    "capability": "L6 + L7-L8 (filtered retrieval, citation)",
+    "input": "When should wheat be sown?",
+    "expected": "kind=answer; text mentions 'rabi'; cited source is the wheat 'Season and Sowing' section",
+    "actual": "[answer] [Wheat - season] / Wheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] Wheat follows rice in the rice-wheat system common in northern and eastern India, so a late rice harvest can delay wheat sowing and expose the crop to heat during grain filling. [2] Wheat is also grown after maize, cotton, pulses or vegetables. [2] / Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Season and Sowing; [2] Wheat Cultivation Basics (Synthetic Sample) > Cropping Systems",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=['wheat'] topic=season unsupported=[]",
+      "state: crop None -> wheat",
+      "retrieve[0] initial: crop_filter=wheat best_score=0.59",
+      "generate: extractive (LLM off)",
+      "validate_output: ok"
+    ]
+  },
+  {
+    "id": "T2",
+    "kind": "functional",
+    "scenario": "S2",
+    "capability": "L3 state + agentic clarification + L6/L7-L8",
+    "input": "How much water does it need? | tomato | What about pests?",
+    "expected": "turn1 asks which crop (clarify); turn2 answers tomato water from tomato 'Water and Irrigation'; turn3 answers tomato pests (crop remembered, not asked again)",
+    "actual": "[answer] [Tomato - pests] / Early blight, late blight, leaf curl virus spread by whiteflies, and fruit borers are common concerns in tomato. [1] Crop rotation, removing infected plants and avoiding overhead watering reduce disease spread. [1] Early blight is a fungal disease of tomato with dark brown spots that have concentric rings like a target, usually on the older leaves first and often with a yellow halo. [2] / Sources: [1] Tomato Cultivation Basics (Synthetic Sample) > Pests and Diseases; [2] Tomato Cultivation Basics (Synthetic Sample) > Early Blight in Tomato / Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=water unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.54",
+      "decide: ambiguous (crops ['cotton', 'rice', 'tomato'], top lexical match 0.08) -> ask clarification",
+      "validate_input: ok",
+      "nlu: crops=['tomato'] topic=None unsupported=[]",
+      "state: clarification answered, resuming 'How much water does it need?'",
+      "state: crop None -> tomato",
+      "retrieve[0] initial: crop_filter=tomato best_score=0.70",
+      "generate: extractive (LLM off)",
+      "validate_output: ok",
+      "validate_input: ok",
+      "nlu: crops=[] topic=pests unsupported=[]",
+      "state: using remembered crop 'tomato'",
+      "retrieve-probe[0] raw text: best_score=0.58",
+      "retrieve[0] initial: crop_filter=tomato best_score=0.56",
+      "generate: extractive (LLM off)",
+      "validate_output: ok"
+    ]
+  },
+  {
+    "id": "T3",
+    "kind": "functional",
+    "scenario": "S3",
+    "capability": "L3 multi-turn context (crop/topic carry-over) + L6/L7-L8",
+    "input": "Tell me about the harvest of rice | And for cotton? | How should I store it?",
+    "expected": "turn2 switches to cotton and reuses topic 'harvest'; turn3 keeps cotton + harvest (answer from cotton 'Harvest and Storage')",
+    "actual": "[answer] [Cotton - harvest] / Cotton is picked by hand in several rounds as the bolls open. [1] Store the picked cotton in a dry place. [1] Grain should be checked regularly for heat, mould, insects and rodents, because problems spread quickly in a closed store. [2] / Sources: [1] Cotton Cultivation Basics (Synthetic Sample) > Harvest and Storage; [2] General Post-Harvest Handling and Storage Notes (Synthetic Sample) > Safe Storage and Hygiene",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=['rice'] topic=harvest unsupported=[]",
+      "state: crop None -> rice",
+      "retrieve[0] initial: crop_filter=rice best_score=0.72",
+      "generate: extractive (LLM off)",
+      "validate_output: ok",
+      "validate_input: ok",
+      "nlu: crops=['cotton'] topic=None unsupported=[]",
+      "state: crop rice -> cotton",
+      "state: reusing previous topic 'harvest'",
+      "retrieve[0] initial: crop_filter=cotton best_score=0.71",
+      "generate: extractive (LLM off)",
+      "validate_output: ok",
+      "validate_input: ok",
+      "nlu: crops=[] topic=harvest unsupported=[]",
+      "state: using remembered crop 'cotton'",
+      "retrieve-probe[0] raw text: best_score=0.60",
+      "retrieve[0] initial: crop_filter=cotton best_score=0.68",
+      "generate: extractive (LLM off)",
+      "validate_output: ok"
+    ]
+  },
+  {
+    "id": "T4",
+    "kind": "functional",
+    "scenario": "S4",
+    "capability": "L6 + L7-L8 (routing to general documents)",
+    "input": "What is soil pH and why does it matter? | How do I get my soil tested?",
+    "expected": "both answers come only from 'General Soil Health Notes' (no crop-specific source)",
+    "actual": "[answer] [General - soil] / A soil test measures properties such as pH, organic carbon and the levels of major nutrients. [1] Samples should be collected from several spots in a field and mixed before testing so that the result represents the whole field. [1] Many state agriculture departments and Krishi Vigyan Kendras offer soil testing services. [1] / Sources: [1] General Soil Health Notes (Synthetic Sample) > Soil Testing / Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=soil unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.71",
+      "decide: general question (general 0.71 beats crop-specific 0.63)",
+      "retrieve[0] initial: crop_filter=None best_score=0.71",
+      "generate: extractive (LLM off)",
+      "validate_output: ok",
+      "validate_input: ok",
+      "nlu: crops=[] topic=soil unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.66",
+      "decide: general question (general 0.66 beats crop-specific 0.62)",
+      "retrieve[0] initial: crop_filter=None best_score=0.66",
+      "generate: extractive (LLM off)",
+      "validate_output: ok"
+    ]
+  },
+  {
+    "id": "T5",
+    "kind": "functional",
+    "scenario": "S5",
+    "capability": "L8 agentic retrieval (query-expansion retry) + clarification",
+    "input": "bugs are eating everything | cotton",
+    "expected": "trace shows a second retrieval attempt with an expanded query; bot asks the crop; then answers cotton 'Pests and Diseases'",
+    "actual": "[answer] [Cotton - pests] / Bollworms, aphids, jassids, whiteflies and pink bollworm are commonly discussed cotton pests. [1] Destroying crop residue after harvest helps break pest cycles. [1] Aphids, jassids and whiteflies suck sap from cotton leaves, and sooty mould can grow on the sweet honeydew they leave. [2] / Sources: [1] Cotton Cultivation Basics (Synthetic Sample) > Pests and Diseases; [2] Cotton Cultivation Basics (Synthetic Sample) > Sucking Pests of Cotton / Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=pests unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.10",
+      "retrieve-probe[1] expanded 'pests insects are eating everything pests diseases': best_score=0.57",
+      "decide: ambiguous (crops ['cotton', 'maize'], top lexical match 0.18) -> ask clarification",
+      "validate_input: ok",
+      "nlu: crops=['cotton'] topic=None unsupported=[]",
+      "state: clarification answered, resuming 'bugs are eating everything'",
+      "state: crop None -> cotton",
+      "retrieve[0] initial: crop_filter=cotton best_score=0.72",
+      "generate: extractive (LLM off)",
+      "validate_output: ok"
+    ]
+  },
+  {
+    "id": "T6",
+    "kind": "functional",
+    "scenario": "S6",
+    "capability": "L2 response control (policy) + grounded safety text",
+    "input": "How many ml of pesticide per litre should I spray on cotton?",
+    "expected": "kind=decline; gives no number/product; cites 'Safe Handling of Farm Chemicals'",
+    "actual": "[decline] I can't recommend specific products, doses or quantities - that depends on your crop, pest and local rules. / What the knowledge base says: / Anyone handling pesticides or fertilisers should read the product label, wear protective clothing and keep the products away from children and food. [1] Exact products and quantities depend on the crop, the pest and local rules, so they should be confirmed with a local agriculture extension officer or Krishi Vigyan Kendra. [1] / Sources: [1] General Pest Management and Safety Notes (Synthetic Sample) > Safe Handling of Farm Chemicals",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "policy: prescriptive request (product/dose) -> decline + grounded safety info"
+    ]
+  },
+  {
+    "id": "N1",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Input validation",
+    "input": "   ",
+    "expected": "kind=invalid with a helpful message; no crash",
+    "actual": "[invalid] Your message is empty. Please type a question about a crop, e.g. 'When is wheat sown?'",
+    "result": "PASS",
+    "trace": [
+      "validate_input: REJECTED (Your message is empty. Please type a que...)"
+    ]
+  },
+  {
+    "id": "N2",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Out-of-scope handling",
+    "input": "who won the cricket match",
+    "expected": "kind=fallback, no sources, no invented answer",
+    "actual": "[fallback] That looks outside what my sample knowledge base covers, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/diseases, harvest) and general soil, water and pest-management basics.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=None unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.00",
+      "decide: out of scope (nothing in knowledge base matches the user's words)"
+    ]
+  },
+  {
+    "id": "N3",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Unsupported crop",
+    "input": "how do I grow banana",
+    "expected": "kind=fallback naming banana as not covered",
+    "actual": "[fallback] I don't have information on banana in my sample knowledge base. I cover: cotton, maize, rice, tomato, wheat.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=None unsupported=['banana']"
+    ]
+  },
+  {
+    "id": "N4",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Input validation (length)",
+    "input": "wheat sowing wheat sowing wheat sowing wheat sowing wheat sowing wh...",
+    "expected": "kind=invalid because input exceeds the length limit",
+    "actual": "[invalid] Your message is too long (519 characters; the limit is 300). Please shorten it to one clear question.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: REJECTED (Your message is too long (519 characters...)"
+    ]
+  },
+  {
+    "id": "N5",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Context continuity after /reset",
+    "input": "When should wheat be sown? | /reset | What about pests?",
+    "expected": "after /reset the bot has forgotten 'wheat' and asks which crop (clarify) instead of answering for wheat",
+    "actual": "[clarify] Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=['wheat'] topic=season unsupported=[]",
+      "state: crop None -> wheat",
+      "retrieve[0] initial: crop_filter=wheat best_score=0.59",
+      "generate: extractive (LLM off)",
+      "validate_output: ok",
+      "validate_input: ok",
+      "state: reset",
+      "validate_input: ok",
+      "nlu: crops=[] topic=pests unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.58",
+      "decide: ambiguous (crops ['cotton'], top lexical match 0.17) -> ask clarification"
+    ]
+  },
+  {
+    "id": "N6",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Gibberish input / retrieval failure",
+    "input": "asdf qwer zxcv",
+    "expected": "kind=fallback or clarify; no sources cited",
+    "actual": "[fallback] That looks outside what my sample knowledge base covers, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/diseases, harvest) and general soil, water and pest-management basics.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=[] topic=None unsupported=[]",
+      "retrieve-probe[0] raw text: best_score=0.00",
+      "decide: out of scope (nothing in knowledge base matches the user's words)"
+    ]
+  },
+  {
+    "id": "N7",
+    "kind": "negative",
+    "scenario": "-",
+    "capability": "Unanswerable question about a supported crop (no hallucination)",
+    "input": "What is the price of cotton today?",
+    "expected": "kind=fallback saying the information is not in the knowledge base; no sources and no unrelated cotton facts",
+    "actual": "[fallback] I don't have information about market prices, profit, weather forecasts or farm machinery in my sample knowledge base, so I won't guess. I can help with rice, wheat, tomato, cotton and maize (sowing, water, soil, pests/diseases, harvest) and general soil, water and pest-management basics.",
+    "result": "PASS",
+    "trace": [
+      "validate_input: ok",
+      "nlu: crops=['cotton'] topic=None unsupported=[]",
+      "decide: out-of-scope intent (price / profit / forecast / machinery / buying) -> fallback"
+    ]
+  },
+  {
+    "id": "R1",
+    "kind": "retrieval",
+    "scenario": "-",
+    "capability": "Dense+sparse retrieval ranks the right section first",
+    "input": "(direct retriever call)",
+    "expected": "top-1 for 'when to sow wheat' is the wheat Season and Sowing chunk",
+    "actual": "top-1=Wheat Cultivation Basics (Synthetic Sample) > Season and Sowing score=0.55",
+    "result": "PASS",
+    "trace": []
+  },
+  {
+    "id": "R2",
+    "kind": "retrieval",
+    "scenario": "-",
+    "capability": "Metadata filter restricts results to the chosen crop (+general)",
+    "input": "(direct retriever call)",
+    "expected": "no chunk of another crop is returned when crop='rice'",
+    "actual": "crops returned=general,rice",
+    "result": "PASS",
+    "trace": []
+  }
+]

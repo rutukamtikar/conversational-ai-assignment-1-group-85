@@ -1,0 +1,29 @@
+# Scenario S5 (test T5) - L8 agentic retrieval (query-expansion retry) + clarification
+# Run at 2026-12-09 08:26:11  (real, unedited output of src/agri_navigator)
+
+You: bugs are eating everything
+Bot [clarify]: Which crop are you asking about? I have notes on: cotton, maize, rice, tomato, wheat.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=[] topic=pests unsupported=[]
+   - retrieve-probe[0] raw text: best_score=0.10
+   - retrieve-probe[1] expanded 'pests insects are eating everything pests diseases': best_score=0.57
+   - decide: ambiguous (crops ['cotton', 'maize'], top lexical match 0.18) -> ask clarification
+
+You: cotton
+Bot [answer]: [Cotton - pests]
+Bollworms, aphids, jassids, whiteflies and pink bollworm are commonly discussed cotton pests. [1] Destroying crop residue after harvest helps break pest cycles. [1] Aphids, jassids and whiteflies suck sap from cotton leaves, and sooty mould can grow on the sweet honeydew they leave. [2]
+Sources: [1] Cotton Cultivation Basics (Synthetic Sample) > Pests and Diseases; [2] Cotton Cultivation Basics (Synthetic Sample) > Sucking Pests of Cotton
+Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.
+  Trace:
+   - validate_input: ok
+   - nlu: crops=['cotton'] topic=None unsupported=[]
+   - state: clarification answered, resuming 'bugs are eating everything'
+   - state: crop None -> cotton
+   - retrieve[0] initial: crop_filter=cotton best_score=0.72
+   - generate: extractive (LLM off)
+   - validate_output: ok
+  Top retrieval hits (dense / sparse / fused):
+   - Cotton Cultivation Basics (Synthetic Sample) > Pests and Diseases  0.87 / 0.36 / 0.72
+   - Cotton Cultivation Basics (Synthetic Sample) > Sucking Pests of Cotton  0.74 / 0.11 / 0.52
+   - Cotton Cultivation Basics (Synthetic Sample) > Pink Bollworm in Cotton  0.72 / 0.08 / 0.5

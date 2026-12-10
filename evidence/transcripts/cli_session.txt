@@ -1,0 +1,27 @@
+Agricultural Knowledge Navigator (sample knowledge base)  - type /help, /quit to exit
+
+You:
+Bot: [Wheat - season]
+Wheat is a rabi crop, sown in the cooler months, generally around October to December in much of India. [1] It prefers cool weather during growth and warmer, dry weather as the grain ripens. [1] Sowing date matters because late sowing can expose the crop to heat during grain filling. [1]
+Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Season and Sowing
+  [trace]
+   - validate_input: ok
+   - nlu: crops=['wheat'] topic=season unsupported=[]
+   - state: crop None -> wheat
+   - retrieve[0] initial: crop_filter=wheat best_score=0.59
+   - validate_output: ok
+
+You:
+Bot: [Wheat - pests]
+Rusts (yellow, brown and black), aphids and termites are commonly reported concerns in wheat. [1] Integrated pest management, or IPM, combines several methods: resistant varieties, crop rotation, field hygiene, biological control and, only when needed, chemical control. [2] Beneficial insects such as ladybird beetles and spiders help keep pests in check. [2]
+Sources: [1] Wheat Cultivation Basics (Synthetic Sample) > Pests and Diseases; [2] General Pest Management and Safety Notes (Synthetic Sample) > Integrated Pest Management
+Note: this is general educational information from a small sample knowledge base, not advice. Please confirm with your local agriculture extension officer or Krishi Vigyan Kendra before acting.
+  [trace]
+   - validate_input: ok
+   - nlu: crops=[] topic=pests unsupported=[]
+   - state: using remembered crop 'wheat'
+   - retrieve-probe[0] raw text: best_score=0.59
+   - retrieve[0] initial: crop_filter=wheat best_score=0.57
+   - validate_output: ok
+
+You: Bye!
