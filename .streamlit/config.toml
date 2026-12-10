@@ -1,0 +1,8 @@
+[server]
+headless = true
+# Listens on this computer only by default. For a hosted notebook/proxy platform, start with
+#   --server.address 0.0.0.0   (see README) and only on a platform you trust.
+port = 8501
+
+[browser]
+gatherUsageStats = false
