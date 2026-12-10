@@ -1,0 +1,34 @@
+TITLE: Cotton Cultivation Basics (Synthetic Sample)
+CROP: cotton
+## Season and Sowing
+Cotton is a kharif crop, sown with the onset of the monsoon in many regions, and it needs a long warm growing season. Black cotton soils of central India are commonly used for the crop.
+## Growth Stages and Duration
+Cotton passes through seedling, vegetative growth, squaring, flowering, boll formation and boll opening. It is a long-season crop that commonly takes about five to eight months from sowing to the end of picking, depending on the variety and region. Picking is spread over several weeks because the bolls do not all open at the same time.
+## Varieties and Seed
+Cotton is grown as hybrids and varieties that differ in duration, fibre length and tolerance to pests and drought. Seed is sold under regulation, and farmers are advised to buy from authorised sellers and keep the purchase receipt. The local extension office can advise which type suits the area. No single cotton variety or hybrid is best everywhere; the choice depends on the soil, rainfall, pest pressure and local advice. Yield varies widely with season and management, and expected yield for an area should come from the local extension office.
+## Water and Irrigation
+Cotton is relatively drought tolerant but is sensitive to water stress at flowering and boll formation. Excess water can cause the plant to shed squares and bolls. Drip irrigation improves water use efficiency.
+## Soil and Nutrients
+Deep, well-drained black or alluvial soils with good water holding capacity suit cotton. Soil testing guides nutrient management, and balanced nutrition supports boll development.
+## Weed Management
+Cotton is planted at wide spacing and grows slowly at first, so weeds can establish quickly between the rows. Inter-row hoeing, hand weeding and mulching are common non-chemical options. Weeds can also host pests, so keeping field bunds clean helps. Herbicide choices must follow the product label and local extension advice.
+## Pests and Diseases
+Bollworms, aphids, jassids, whiteflies and pink bollworm are commonly discussed cotton pests. Regular scouting and following local extension advice are the basis of integrated pest management. Destroying crop residue after harvest helps break pest cycles.
+## Harvest and Storage
+Cotton is picked by hand in several rounds as the bolls open. Picking should be done when bolls are fully open and dry, and the picked cotton should be kept free of leaves and trash to preserve fibre quality. Store the picked cotton in a dry place.
+## Land Preparation and Spacing
+Cotton needs a deep, well-prepared seedbed, and deep ploughing before sowing helps roots grow and can expose pest stages to sun and birds. Cotton is sown at wide spacing, and how far apart the rows and plants are placed depends on the variety or hybrid, soil and rainfall. The local extension office publishes recommended spacing for each area, and wider spacing gives each plant room for branches and bolls.
+## Cotton Plant Parts and Boll Development
+The cotton plant first forms squares, which are small flower buds. Each square opens into a flower, and after pollination the flower falls and a boll develops. The boll opens when mature and shows the fibre. Squares and young bolls are easily shed when the plant is stressed.
+## Boll and Square Shedding
+Cotton plants drop squares and young bolls when stressed by too little or too much water, pest damage, cloudy weather, high temperature or nutrient imbalance. Some shedding is normal because the plant sheds more fruit than it can carry. Regular scouting and steady soil moisture reduce losses.
+## Bt Cotton
+Bt cotton carries a gene from a soil bacterium that makes the plant produce a protein toxic to certain bollworms. It protects against some bollworms but not against sucking pests such as aphids, jassids and whiteflies. Resistance can develop in pests, so refuge and other resistance-management practices recommended locally should be followed.
+## Climate and Temperature
+Cotton needs warm weather, plenty of sunshine and a long frost-free season. Cool or cloudy weather at flowering and boll formation increases shedding, and rain at picking spoils fibre quality.
+## Pink Bollworm in Cotton
+Pink bollworm larvae feed inside cotton bolls, damaging the seed and lint, and attacked flowers can look twisted, or rosetted. Destroying crop residue after harvest and following local advice on timely sowing and picking help break the pest cycle.
+## American Bollworm in Cotton
+American bollworm larvae feed on cotton squares and bolls and leave round holes in them. Regular scouting helps detect eggs and young larvae early.
+## Sucking Pests of Cotton
+Aphids, jassids and whiteflies suck sap from cotton leaves, and sooty mould can grow on the sweet honeydew they leave. Leaf reddening can indicate nutrient stress or water stress as well as pest damage.

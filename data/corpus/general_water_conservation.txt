@@ -1,0 +1,8 @@
+TITLE: General Water Conservation Notes (Synthetic Sample)
+CROP: general
+## Mulching and Water Saving
+Mulching means covering the soil surface with straw, leaves or plastic film to reduce evaporation and suppress weeds. Drip irrigation delivers water close to the roots and generally wastes less water than flooding a field. Watering early in the morning reduces losses to evaporation.
+## Rainwater Harvesting
+Rainwater harvesting collects and stores runoff in farm ponds or tanks so that it can be used for irrigation in dry periods. Checking soil moisture by hand before irrigating helps avoid over-watering.
+## Irrigation Methods
+Flood irrigation lets water cover the whole field and is simple but wasteful. Furrow irrigation sends water along channels between rows. Sprinkler irrigation sprays water like rain. Drip irrigation is a network of pipes with emitters that release water drop by drop near each plant's roots, wasting little water, and it can reduce weeds between rows. Drip systems cost more to install and need clean water and regular cleaning so the emitters do not clog.

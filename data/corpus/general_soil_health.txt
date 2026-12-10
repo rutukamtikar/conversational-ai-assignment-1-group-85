@@ -1,0 +1,16 @@
+TITLE: General Soil Health Notes (Synthetic Sample)
+CROP: general
+## Soil pH
+Soil pH is a measure of how acidic or alkaline a soil is, on a scale where 7 is neutral. Most crops grow best in soils that are roughly between pH 6 and 7.5, because nutrient availability to plant roots changes with pH. Very acidic or very alkaline soils can limit crop growth.
+## Soil Testing
+A soil test measures properties such as pH, organic carbon and the levels of major nutrients. Samples should be collected from several spots in a field and mixed before testing so that the result represents the whole field. Many state agriculture departments and Krishi Vigyan Kendras offer soil testing services.
+## Organic Matter and Crop Rotation
+Adding organic matter such as compost or farmyard manure improves soil structure and water holding capacity. Crop rotation, for example following a cereal with a legume, helps reduce pest and disease build-up and can improve soil fertility.
+## Soil Moisture and Structure
+Soils that are compacted or crusted hold less water and make it harder for roots to grow. Adding organic matter, avoiding working very wet soil and keeping the surface covered help maintain good structure. Sandy soils drain quickly and hold little water, while clay soils hold more water but drain slowly.
+## Compost and Farmyard Manure
+Compost is decomposed plant and animal residue. It is made by piling layers of crop residue, leaves, kitchen waste and dung, keeping the pile moist and turning it from time to time so that air reaches it. It is ready in a few months, when it is dark, crumbly and smells earthy. Compost adds organic matter, improves soil structure and water holding capacity and feeds soil life.
+## Soil Erosion
+Soil erosion is the loss of topsoil by water or wind. It is worse on bare soil, steep slopes and after heavy rain. Mulching, cover crops, contour bunds or ridges, terraces, trees as windbreaks and reduced tillage all help reduce erosion. Topsoil holds most of the soil's organic matter and nutrients, so its loss reduces fertility.
+## Soil Salinity
+Soil salinity means the soil contains too much soluble salt. It can come from poor-quality irrigation water, poor drainage and high evaporation, and it often shows as a white crust on the surface, poor germination and scorched leaf edges. Better drainage, good-quality water, salt-tolerant crops and added organic matter help, and a soil or water test confirms the problem.

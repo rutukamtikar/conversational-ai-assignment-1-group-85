@@ -1,0 +1,32 @@
+TITLE: Maize Cultivation Basics (Synthetic Sample)
+CROP: maize
+## Season and Sowing
+Maize can be grown in the kharif season and, in some regions, in the rabi and summer seasons as well. It needs warm weather and well-drained fields because young plants are sensitive to waterlogging.
+## Growth Stages and Duration
+Maize passes through germination, vegetative growth, tasseling, silking, grain filling and maturity. Depending on the variety or hybrid, the crop commonly takes about three to four months from sowing to harvest. Early-maturing types suit areas with a short season, and full-season types usually give higher grain yield when conditions allow.
+## Varieties and Seed
+Maize is grown as open-pollinated varieties, hybrids and specialty types such as sweet corn and baby corn. Hybrid seed is usually bought fresh each season because seed saved from a hybrid does not give uniform plants. The local extension office can advise which variety or hybrid suits the area and season, and seed should come from a reliable source. No single maize variety or hybrid is best everywhere; the choice depends on the season, soil, water and local pests. Yield depends on these factors and on management, and varies widely between farms and seasons, so expected yield for an area should come from the local extension office.
+## Water and Irrigation
+Maize is most sensitive to water stress at tasseling, silking and cob filling. Adequate soil moisture is important at these stages, while standing water in the field should be avoided.
+## Soil and Nutrients
+Maize grows best in fertile, well-drained loamy soils with good organic matter. The crop has a high nitrogen demand, and a soil test helps in planning nutrient management.
+## Weed Management
+Young maize grows slowly at first, so weeds that emerge early can compete strongly for light, water and nutrients. Timely weeding in the first weeks, inter-row hoeing and mulching are common non-chemical options. Herbicide choices must follow the product label and local extension advice.
+## Pests and Diseases
+Fall armyworm, stem borers and leaf blights are commonly reported in maize. Early scouting of young plants helps detect damage before it spreads. Local agriculture extension offices can confirm which pests are active in an area.
+## Harvest and Storage
+Maize is harvested when the husks dry and the grains are hard. Grain should be dried to a safe moisture level before storage to avoid mould. Cobs left in the field after maturity are more exposed to birds, insects and rain damage.
+## Land Preparation and Planting Methods
+Maize needs a well-prepared, well-drained seedbed. Fields are ploughed and levelled, and in some areas maize is planted on ridges or raised beds to avoid waterlogging. Seed is sown in rows at a depth that suits the soil moisture. How far apart maize plants should be, the plant spacing and plant population, depends on the hybrid or variety, the season, soil fertility and moisture, and the local extension office publishes recommended spacing for each area.
+## Pollination and Grain Filling
+Maize is wind-pollinated. Pollen falls from the tassel onto the silks, and each silk is connected to one kernel. Heat, drought or poor pollen shed around silking leads to poor pollination, so cobs are only partly filled with gaps in the kernel rows. Water stress during grain filling also reduces cob filling and grain weight.
+## Cropping Systems and Intercropping
+Maize is often intercropped with legumes such as cowpea, beans or other pulses, which use the space between rows and add nitrogen to the soil. It is also grown in rotation with wheat, potato or legumes. Intercropping needs suitable row arrangements so that the legume does not shade the maize.
+## Climate and Temperature
+Maize prefers warm weather and grows poorly in cold. It is sensitive to drought at tasseling and silking, and also to waterlogging when young. Very high temperatures at silking can cause poor grain set.
+## Fall Armyworm in Maize
+Fall armyworm larvae are caterpillars that feed in the whorl and on the leaves of maize, leaving ragged holes and sawdust-like droppings. Early scouting of young plants helps detect the damage before it spreads, and the extension office can confirm the pest and advise on control.
+## Stem Borers and Leaf Blights in Maize
+Maize stem borers cause dead hearts in young plants and tunnelling in stems. Leaf blights show as long grey-green or tan lesions on the leaves. Field hygiene, resistant hybrids and rotation reduce the risk.
+## Nutrient Stress Signs in Maize
+Yellowing of the older leaves of maize can indicate a nitrogen shortage, and purplish young leaves can indicate low phosphorus or cold soil. Waterlogging and drought can cause similar symptoms, so a soil test helps confirm the cause.

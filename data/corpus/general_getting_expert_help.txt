@@ -1,0 +1,12 @@
+TITLE: General Guide to Getting Local Expert Help (Synthetic Sample)
+CROP: general
+## Extension Offices and Krishi Vigyan Kendras
+Krishi Vigyan Kendras and state agriculture department extension offices give local advice on varieties, sowing dates, pests and soil testing. They know which problems are active in a district and which products are permitted. Farmers can take a leaf or plant sample, or a clear photograph, when asking about a pest or disease.
+## Keeping Simple Field Records
+Writing down sowing dates, varieties, irrigation dates, observed pests and harvest dates helps farmers compare seasons and describe problems accurately to an expert. Records also help in noticing which practices worked in a particular field.
+## What This Assistant Cannot Do
+General information is not a substitute for local advice. Decisions about pesticide products, doses, quantities and exact timings depend on the crop, the pest, the weather and local rules, and they should be confirmed with a qualified local expert.
+## What Is a Krishi Vigyan Kendra
+A Krishi Vigyan Kendra, or KVK, is a district-level farm science centre linked to an agricultural university or research institute. It provides training, field demonstrations, soil testing and advice to farmers on crops, pests and farm practices.
+## Government Schemes and Support
+Governments run schemes for seeds, crop insurance, credit, farm equipment and soil health cards. Details, eligibility and amounts change over time and differ between states, so the local agriculture department, a Krishi Vigyan Kendra or a bank branch can give current information. This assistant does not hold scheme details.
