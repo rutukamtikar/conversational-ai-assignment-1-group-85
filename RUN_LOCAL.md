@@ -36,17 +36,3 @@ python tests/run_limitations.py              -> evidence/known_limitations.txt
 python tests/run_llm_live.py                 -> evidence/transcripts_llm/  (needs the key; takes 1-2 minutes)
 ```
 Small differences (latency, a score or two) are normal on a different machine: report YOUR numbers.
-
-## 5. Rebuild the report PDF
-```
-python report/build_report.py                -> report/Group_85_A1_PhaseI_Report.pdf
-```
-Before rebuilding: put the real GitHub URL, Stream URL, commit IDs, timestamps and each member's AI-use row into
-`report/build_report.py` (search for TO FILL / TODO) and `CONTRIBUTIONS.md`. Replace the latency numbers in section 4.5
-(and SC6 in section 3) with the figures you measured. Then upload `Group_85_A1_PhaseI_Report.pdf`.
-
-## 6. Troubleshooting
-* `Access is denied` on pip/streamlit: use `python -m pip ...` / `python -m streamlit ...`; move out of OneDrive.
-* `No matching distribution found`: update Python (3.11/3.12 tested) or paste the error to your team.
-* `No module named agri_navigator`: run from the project folder (tests/run_* scripts) or from `src` (the CLI).
-* LLM says "extractive mode": `.env` must be in the project root and contain `GROQ_API_KEY=` + key (no quotes/spaces).
