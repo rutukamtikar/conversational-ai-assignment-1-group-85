@@ -1,6 +1,9 @@
+from pathlib import Path
 import matplotlib; matplotlib.use("Agg")
 import matplotlib.pyplot as plt
 from matplotlib.patches import FancyBboxPatch, FancyArrowPatch
+
+DOCS_DIR = Path(__file__).resolve().parent
 
 def box(ax, x, y, w, h, text, fc="#E8F0FE", ec="#1a4f9c", fs=8.5, bold=False):
     ax.add_patch(FancyBboxPatch((x, y), w, h, boxstyle="round,pad=0.02,rounding_size=0.08", fc=fc, ec=ec, lw=1.3))
@@ -32,7 +35,7 @@ arrow(ax, (8.9, 2.35), (8.9, 1.95), "chunks", lx=0.55, ly=0); arrow(ax, (5.5, 2.
 arrow(ax, (4.3, 2.3), (3.9, 1.1), "check", lx=-0.1, ly=-0.2)
 arrow(ax, (4.9, 3.5), (3.9, 4.2), "answer", lx=-0.1, ly=0.15); arrow(ax, (2.0, 4.35), (0.9, 3.2), "validated reply", lx=-0.5, ly=0.2)
 arrow(ax, (5.9, 3.5), (5.9, 3.95), "log", lx=0.25, ly=0, style="->")
-plt.tight_layout(); plt.savefig("/home/claude/agri-navigator/docs/diagram1_overall_architecture.png", dpi=170); plt.close()
+plt.tight_layout(); plt.savefig(DOCS_DIR / "diagram1_overall_architecture.png", dpi=170); plt.close()
 
 # ---------- Diagram 2: component / per-turn flow
 fig, ax = plt.subplots(figsize=(11, 7.6)); ax.set_xlim(0, 11); ax.set_ylim(0, 7.6); ax.axis("off")
@@ -58,5 +61,5 @@ arrow(ax, (5.7, 5.7), (5.7, 5.3)); arrow(ax, (5.7, 4.3), (5.7, 4.0)); arrow(ax, 
 arrow(ax, (7.2, 2.0), (7.9, 3.8), rad=0.2); arrow(ax, (9.35, 3.4), (9.35, 2.9)); arrow(ax, (9.35, 1.9), (9.35, 1.3))
 arrow(ax, (7.9, 2.3), (3.2, 1.6), rad=0.35, color="#a02020")
 ax.text(0.2, 0.55, "Red = conversation state.  READ in step 5 (remembered crop/topic) and step 7 (pending question);\nWRITE in step 7 (store pending question) and step 11 (crop, topic, history).  Red arrows: state read (5->6) and write (11->5).", fontsize=8, color="#a02020", va="center")
-plt.tight_layout(); plt.savefig("/home/claude/agri-navigator/docs/diagram2_component_flow.png", dpi=170); plt.close()
+plt.tight_layout(); plt.savefig(DOCS_DIR / "diagram2_component_flow.png", dpi=170); plt.close()
 print("ok")

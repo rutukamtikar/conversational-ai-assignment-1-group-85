@@ -4,7 +4,7 @@ Group 85 | Course: Conversational AI (S1-26_AIMLCZG521) | Members: Rutu Kamtikar
 Kamakshi Valli Jayanthi (2025AA05889), Bhavya Sharma (2025AA05939), Nagabandi Chandana (2025AA05912)
 
 ## Purpose
-A command-line conversational assistant that answers **general, non-prescriptive** crop-care questions
+A Python conversational assistant (with a Streamlit browser chat UI and a command-line interface) that answers **general, non-prescriptive** crop-care questions
 (rice, wheat, tomato, cotton, maize + general soil/water/pest notes) from a small **synthetic sample**
 knowledge base (15 documents, 118 chunks), with a citation on every sentence. It asks which crop you mean when a question is
 ambiguous, remembers the crop/topic across turns, retries retrieval when wording is unusual, and declines
